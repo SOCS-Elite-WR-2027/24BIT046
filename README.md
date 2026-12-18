@@ -1,0 +1,2 @@
+# 24BIT046
+Student repository - JANARTHANAN S - 24BIT046
